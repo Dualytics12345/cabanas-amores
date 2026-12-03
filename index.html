@@ -64,17 +64,22 @@
     });
   </script>
 
-  <!-- Temática especial de Halloween: Cabañas Amor.es -->
-  <style id="halloween-theme">
+  <!-- Temática especial de Navidad: Cabañas Amor.es -->
+  <style id="navidad-theme">
     :root {
-      --halloween-orange: #ff7518;
-      --halloween-purple: #32104b;
-      --halloween-black: #120b18;
-      --halloween-glow: rgba(255, 117, 24, .28);
+      --navidad-red: #c41e3a;
+      --navidad-dark-red: #8f1225;
+      --navidad-green: #1b4d3e;
+      --navidad-dark-green: #0d281e;
+      --navidad-light-green: #2d6a4f;
+      --navidad-gold: #f5ba42;
+      --navidad-gold-light: #ffd166;
+      --navidad-glow: rgba(196, 30, 58, .28);
+      --navidad-gold-glow: rgba(245, 186, 66, .35);
     }
 
     body {
-      background-color: #fffaf5;
+      background-color: #f7fafc;
     }
 
     body::before {
@@ -83,30 +88,31 @@
       inset: 0;
       pointer-events: none;
       z-index: 999;
-      opacity: .12;
+      opacity: .18;
       background:
-        radial-gradient(circle at 8% 12%, #ff7518 0 2px, transparent 3px),
-        radial-gradient(circle at 88% 28%, #6d2c91 0 2px, transparent 3px),
-        radial-gradient(circle at 18% 76%, #ff7518 0 2px, transparent 3px),
-        radial-gradient(circle at 78% 86%, #6d2c91 0 2px, transparent 3px);
-      background-size: 150px 150px, 190px 190px, 170px 170px, 210px 210px;
+        radial-gradient(circle at 10% 15%, #c41e3a 0 1.5px, transparent 2.5px),
+        radial-gradient(circle at 85% 25%, #2d6a4f 0 2px, transparent 3px),
+        radial-gradient(circle at 20% 75%, #f5ba42 0 1.5px, transparent 2.5px),
+        radial-gradient(circle at 75% 85%, #64b5f6 0 2px, transparent 3px);
+      background-size: 160px 160px, 190px 190px, 170px 170px, 210px 210px;
     }
 
     .header-area {
-      border-bottom: 3px solid var(--halloween-orange);
-      box-shadow: 0 4px 18px rgba(20, 8, 30, .18);
+      border-bottom: 3px solid var(--navidad-red);
+      box-shadow: 0 4px 18px rgba(13, 40, 30, .18);
     }
 
     .header-area .logo h1 {
-      color: var(--halloween-purple);
+      color: var(--navidad-red);
+      text-shadow: 1px 1px 0 rgba(0, 0, 0, .05);
     }
 
     .header-area .nav li a:hover,
     .header-area .nav li a.active {
-      color: var(--halloween-orange) !important;
+      color: var(--navidad-red) !important;
     }
 
-    .halloween-ribbon {
+    .navidad-ribbon {
       position: relative;
       z-index: 2;
       padding: 13px 18px;
@@ -114,29 +120,32 @@
       text-align: center;
       font-weight: 700;
       letter-spacing: .35px;
-      background: linear-gradient(100deg, #180d22, #3a1454 55%, #180d22);
-      border-bottom: 2px solid var(--halloween-orange);
+      background: linear-gradient(100deg, #0d281e, #1b4d3e 50%, #0d281e);
+      border-bottom: 3px solid var(--navidad-gold);
+      border-top: 2px solid var(--navidad-red);
       overflow: hidden;
     }
 
-    .halloween-ribbon::before,
-    .halloween-ribbon::after {
-      content: "✦";
-      color: var(--halloween-orange);
+    .navidad-ribbon::before,
+    .navidad-ribbon::after {
+      content: "❄";
+      color: var(--navidad-gold);
       margin: 0 12px;
     }
 
-    .halloween-ribbon span {
-      color: #ff9b48;
+    .navidad-ribbon span.navidad-tag {
+      color: var(--navidad-gold-light);
+      text-shadow: 0 0 12px rgba(255, 209, 102, .6);
+      font-weight: 800;
     }
 
     .main-banner .header-text h2 {
-      text-shadow: 2px 3px 0 #24102f, 0 0 18px rgba(255, 117, 24, .55);
+      text-shadow: 2px 3px 0 #0d281e, 0 0 18px rgba(196, 30, 58, .55);
     }
 
     .section-heading h2,
     .properties .item h4 a {
-      text-decoration-color: var(--halloween-orange);
+      text-decoration-color: var(--navidad-red);
       text-decoration-thickness: 2px;
     }
 
@@ -150,20 +159,21 @@
     }
 
     .properties .item {
-      border: 1px solid rgba(255, 117, 24, .35);
-      box-shadow: 0 7px 22px rgba(36, 16, 47, .09);
+      position: relative;
+      border: 1px solid rgba(196, 30, 58, .28);
+      box-shadow: 0 7px 22px rgba(27, 77, 62, .08);
       transition: transform .25s ease, box-shadow .25s ease;
     }
 
     .properties .item:hover {
       transform: translateY(-5px);
-      box-shadow: 0 12px 28px var(--halloween-glow);
+      box-shadow: 0 12px 28px var(--navidad-glow);
     }
 
     .main-button a,
     .icon-button a {
-      background: linear-gradient(135deg, #ff7518, #d94b00) !important;
-      border-color: #ff7518 !important;
+      background: linear-gradient(135deg, #c41e3a, #8f1225) !important;
+      border-color: #c41e3a !important;
       color: #fff !important;
       border-radius: 25px;
       transition: transform .2s ease, box-shadow .2s ease;
@@ -172,10 +182,11 @@
     .main-button a:hover,
     .icon-button a:hover {
       transform: translateY(-2px);
-      box-shadow: 0 6px 16px var(--halloween-glow);
+      box-shadow: 0 6px 18px var(--navidad-glow);
+      background: linear-gradient(135deg, #d42426, #a11429) !important;
     }
 
-    .halloween-bubble {
+    .navidad-bubble {
       position: fixed;
       right: 18px;
       bottom: 105px;
@@ -186,15 +197,15 @@
       align-items: center;
       justify-content: center;
       border-radius: 50%;
-      background: linear-gradient(145deg, #ff9b24, #e64a00);
-      border: 2px solid #fff0d7;
-      box-shadow: 0 5px 20px rgba(0, 0, 0, .25);
+      background: linear-gradient(145deg, #c41e3a, #1b4d3e);
+      border: 2px solid var(--navidad-gold);
+      box-shadow: 0 5px 20px rgba(196, 30, 58, .4);
       font-size: 31px;
-      animation: halloween-float 3s ease-in-out infinite;
+      animation: navidad-float 3s ease-in-out infinite;
       pointer-events: none;
     }
 
-    @keyframes halloween-float {
+    @keyframes navidad-float {
 
       0%,
       100% {
@@ -206,19 +217,19 @@
       }
     }
 
-    .halloween-corner {
+    .navidad-corner {
       position: absolute;
       top: 12px;
       right: 14px;
       z-index: 2;
-      font-size: 25px;
-      filter: drop-shadow(0 2px 3px rgba(0, 0, 0, .25));
+      font-size: 26px;
+      filter: drop-shadow(0 2px 4px rgba(0, 0, 0, .3));
       pointer-events: none;
     }
 
     footer {
-      border-top: 4px solid var(--halloween-orange);
-      background: linear-gradient(120deg, #180d22, #32104b) !important;
+      border-top: 4px solid var(--navidad-gold);
+      background: linear-gradient(120deg, #0a1f17, #1b4d3e) !important;
     }
 
     footer p,
@@ -227,17 +238,17 @@
     }
 
     @media (max-width: 767px) {
-      .halloween-ribbon {
+      .navidad-ribbon {
         font-size: 13px;
         padding: 11px 8px;
       }
 
-      .halloween-ribbon::before,
-      .halloween-ribbon::after {
+      .navidad-ribbon::before,
+      .navidad-ribbon::after {
         margin: 0 4px;
       }
 
-      .halloween-bubble {
+      .navidad-bubble {
         width: 48px;
         height: 48px;
         right: 12px;
@@ -246,8 +257,8 @@
       }
     }
 
-    /* Toques de Día de Muertos */
-    .muertos-rain {
+    /* Efectos Navideños: Nieve y Guirnalda */
+    .navidad-snow {
       position: fixed;
       inset: 0;
       z-index: 998;
@@ -256,30 +267,30 @@
       contain: layout paint;
     }
 
-    .muertos-emoji {
+    .snow-flake {
       position: absolute;
       top: -12vh;
       left: var(--left, 50%);
       font-size: var(--size, 22px);
       line-height: 1;
       opacity: 0;
-      filter: drop-shadow(0 2px 2px rgba(40, 12, 40, .16));
-      animation: muertos-fall var(--duration, 12s) linear var(--delay, 0s) infinite;
+      filter: drop-shadow(0 0 4px rgba(255, 255, 255, .8));
+      animation: snow-fall var(--duration, 12s) linear var(--delay, 0s) infinite;
       will-change: transform, opacity;
     }
 
-    @keyframes muertos-fall {
+    @keyframes snow-fall {
       0% {
         transform: translate3d(0, -8vh, 0) rotate(0deg);
         opacity: 0;
       }
 
       8% {
-        opacity: .88;
+        opacity: .9;
       }
 
       85% {
-        opacity: .82;
+        opacity: .85;
       }
 
       100% {
@@ -288,53 +299,72 @@
       }
     }
 
-    .muertos-papel-picado {
+    .navidad-garland {
       display: flex;
       justify-content: center;
-      gap: 5px;
-      padding: 0 8px 7px;
-      background: #fffaf5;
+      gap: 6px;
+      padding: 3px 8px 6px;
+      background: #edf5f0;
+      border-bottom: 1px solid rgba(27, 77, 62, .15);
       overflow: hidden;
     }
 
-    .muertos-papel-picado span {
-      width: 28px;
+    .navidad-garland span {
+      width: 26px;
       height: 22px;
-      flex: 0 0 28px;
+      flex: 0 0 26px;
       display: grid;
       place-items: center;
       color: #fff;
       font-size: 13px;
-      clip-path: polygon(0 0, 100% 0, 100% 78%, 50% 100%, 0 78%);
-      box-shadow: 0 2px 4px rgba(0, 0, 0, .12);
+      border-radius: 4px 4px 12px 12px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, .14);
+      animation: ornament-glow 2.5s ease-in-out infinite alternate;
     }
 
-    .muertos-papel-picado span:nth-child(4n+1) {
-      background: #e94e77;
+    .navidad-garland span:nth-child(4n+1) {
+      background: #c41e3a;
+      animation-delay: 0s;
     }
 
-    .muertos-papel-picado span:nth-child(4n+2) {
-      background: #6d2c91;
+    .navidad-garland span:nth-child(4n+2) {
+      background: #f5ba42;
+      color: #333;
+      animation-delay: 0.6s;
     }
 
-    .muertos-papel-picado span:nth-child(4n+3) {
-      background: #e87516;
+    .navidad-garland span:nth-child(4n+3) {
+      background: #1b4d3e;
+      animation-delay: 1.2s;
     }
 
-    .muertos-papel-picado span:nth-child(4n) {
-      background: #159b86;
+    .navidad-garland span:nth-child(4n) {
+      background: #2575fc;
+      animation-delay: 1.8s;
+    }
+
+    @keyframes ornament-glow {
+      0% {
+        filter: brightness(0.9);
+        transform: translateY(0);
+      }
+
+      100% {
+        filter: brightness(1.15) drop-shadow(0 0 4px rgba(245, 186, 66, .6));
+        transform: translateY(1.5px);
+      }
     }
 
     .section-heading h2::before,
     .section-heading h2::after {
-      content: " ✿ ";
-      color: #e87516;
+      content: " ❄ ";
+      color: var(--navidad-red);
       font-size: .7em;
       vertical-align: middle;
     }
 
     .properties .item::before {
-      content: "🌼";
+      content: "🎄";
       position: absolute;
       z-index: 3;
       top: 8px;
@@ -345,25 +375,24 @@
       filter: drop-shadow(0 1px 2px rgba(0, 0, 0, .2));
     }
 
-    .properties .item {
-      position: relative;
-    }
-
-    .halloween-ribbon {
-      border-top: 2px solid #e87516;
+    .card .badge.bg-primary {
+      background: linear-gradient(135deg, var(--navidad-red), var(--navidad-dark-red)) !important;
+      border: 1px solid var(--navidad-gold);
+      color: #fff !important;
+      font-weight: 600;
     }
 
     @media (max-width: 767px) {
-      .muertos-emoji {
+      .snow-flake {
         font-size: var(--mobile-size, 18px);
       }
 
-      .muertos-papel-picado {
+      .navidad-garland {
         gap: 3px;
         padding-bottom: 5px;
       }
 
-      .muertos-papel-picado span {
+      .navidad-garland span {
         width: 22px;
         height: 18px;
         flex-basis: 22px;
@@ -372,12 +401,12 @@
 
       .section-heading h2::before,
       .section-heading h2::after {
-        content: " ✿ ";
+        content: " ❄ ";
       }
     }
 
     @media (prefers-reduced-motion: reduce) {
-      .halloween-bubble {
+      .navidad-bubble {
         animation: none;
       }
 
@@ -387,7 +416,7 @@
         transition: none;
       }
 
-      .muertos-emoji {
+      .snow-flake {
         animation: none;
         display: none;
       }
@@ -398,17 +427,18 @@
 
 <body>
 
-  <!-- Franja temática de Halloween -->
-  <div class="halloween-ribbon" role="note" aria-label="Temporada de Halloween">
-    🎃 <span>HALLOWEEN EN CABAÑAS AMOR.ES</span> 🦇
-    <span style="color:#fff;font-weight:500;"> Vive una escapada de misterio, bosque y fogata en Real del Monte.</span>
-    👻
+  <!-- Franja temática de Navidad -->
+  <div class="navidad-ribbon" role="note" aria-label="Temporada de Navidad">
+    🎄 <span class="navidad-tag">NAVIDAD EN CABAÑAS AMOR.ES</span> ❄️
+    <span style="color:#fff;font-weight:500;"> Vive una mágica estancia navideña entre el bosque, chimeneas y niebla en
+      Real del Monte.</span>
+    🎅
   </div>
-  <div class="muertos-papel-picado" aria-hidden="true">
-    <span>✿</span><span>☠</span><span>🌼</span><span>✦</span><span>🕯</span><span>✿</span><span>☠</span><span>🌼</span><span>✦</span><span>🕯</span><span>✿</span><span>☠</span>
+  <div class="navidad-garland" aria-hidden="true">
+    <span>❄</span><span>✨</span><span>🔔</span><span>⭐</span><span>🎄</span><span>🎁</span><span>❄</span><span>✨</span><span>🔔</span><span>⭐</span><span>🎄</span><span>🎁</span><span>❄</span>
   </div>
-  <div class="halloween-bubble" aria-hidden="true">🎃</div>
-  <div id="muertos-rain" class="muertos-rain" aria-hidden="true"></div>
+  <div class="navidad-bubble" aria-hidden="true" title="¡Feliz Navidad!">🎅</div>
+  <div id="navidad-snow" class="navidad-snow" aria-hidden="true"></div>
 
   <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
 
@@ -467,7 +497,7 @@
   <!-- ***** Header Area End ***** -->
 
   <div class="main-banner" style="position:relative;">
-    <span class="halloween-corner" aria-hidden="true">🦇 🎃</span>
+    <span class="navidad-corner" aria-hidden="true">🎄 🎅 ❄️</span>
     <div class="owl-carousel owl-banner">
       <div class="item item-1">
         <div class="header-text">
@@ -594,18 +624,19 @@
       <div class="row">
         <div class="col-lg-6 col-md-6">
           <div class="item">
-            <a href="property-details.html"><img src="assets/images/oct.jpeg" alt=""></a>
-            <span class="category">MES OCTUBRE</span>
+            <a href="property-details.html"><img src="assets/images/diciembre.jpeg"
+                alt="Promoción Navidad y Fin de Año"></a>
+            <span class="category">TEMPORADA NAVIDEÑA</span>
             <h4><a href="property-details.html">¿Que incluye?</a></h4>
             <ul>
-              <li><span>CABAÑAS AMORES</span></li>
-              <li><span>QUEDATE UNA NOCHE Y LA SEGUNDA A 50% DE DESCUENTO</span></li>
+              <li><span>CABAÑAS AMOR.ES</span></li>
+              <li><span>VIVE LA MAGIA NAVIDEÑA EN EL BOSQUE CON CHIMENEA, CAFE GRATIS DE OLLA DE CORTESIAS</span></li>
 
               <li><span></span></li>
             </ul>
             <div class="main-button">
               <a
-                href="https://wa.me/527714654896?text=Hola,%20Quisiera%20reservar%20el%20Paquete%20Vigente%20del%20mes%20">Reservar
+                href="https://wa.me/527714654896?text=Hola,%20Quisiera%20reservar%20el%20Paquete%20Navideño%20y%20Fin%20de%20Año">Reservar
                 Ahora!!!</a>
             </div>
           </div>
@@ -637,13 +668,14 @@
       <div class="row justify-content-center">
         <div class="col-lg-8 text-center">
           <!-- Título de la sección -->
-          <h2>MES OCTUBRE</h2>
+          <h2>ESPECIAL NAVIDAD Y DICIEMBRE</h2>
         </div>
       </div>
       <div class="row justify-content-center">
         <div class="col-lg-6 text-center">
           <!-- Imagen debajo del título -->
-          <img src="assets/images/oct.jpeg" class="w-100 shadow-1-strong rounded mt-4" alt="Promoción Especial">
+          <img src="assets/images/diciembre.jpeg" class="w-100 shadow-1-strong rounded mt-4"
+            alt="Promoción Especial Navidad">
         </div>
       </div>
     </div>
@@ -1129,7 +1161,7 @@
           <div class="item">
             <a href="property-details.html"><img src="assets/images/B1.jpg" alt=""></a>
             <span class="category">Cabaña Individual</span>
-            <h6>$1,500.00/Dia</h6>
+            <h6>$1,350.00/Dia</h6>
             <h4><a href="property-details.html">Esperanza</a></h4>
             <ul>
               <li>Cama Matrimonial: <span>1</span></li>
@@ -1148,7 +1180,7 @@
           <div class="item">
             <a href="property-details.html"><img src="assets/images/B5.jpg" alt=""></a>
             <span class="category">Cabaña Individual</span>
-            <h6>$1,500.00/Dia</h6>
+            <h6>$1,350.00/Dia</h6>
             <h4><a href="property-details.html">Libertad</a></h4>
             <ul>
               <li>Cama Matrimonial: <span>1</span></li>
@@ -1167,7 +1199,7 @@
           <div class="item">
             <a href="property-details.html"><img src="assets/images/C4.jpeg" alt=""></a>
             <span class="category">Cabaña Individual</span>
-            <h6>$1,500.00/Dia</h6>
+            <h6>$1,350.00/Dia</h6>
             <h4><a href="property-details.html">Empatia</a></h4>
             <ul>
               <li>Cama Matrimonial: <span>1</span></li>
@@ -1225,7 +1257,7 @@
           <div class="item">
             <a href="property-details.html"><img src="assets/images/B8.jpg" alt=""></a>
             <span class="category">Cabaña Familiar o Doble</span>
-            <h6>$2,200.00/Dia</h6>
+            <h6>$2,000.00/Dia</h6>
             <h4><a href="property-details.html">Familia</a></h4>
             <ul>
               <li>Recamaras independientes: <span>2</span></li>
@@ -1245,7 +1277,7 @@
           <div class="item">
             <a href="property-details.html"><img src="assets/images/B9.jpg" alt=""></a>
             <span class="category">Cabaña Familiar o Doble</span>
-            <h6>$2,200.00/Dia</h6>
+            <h6>$2,000.00/Dia</h6>
             <h4><a href="property-details.html">Igualdad</a></h4>
             <ul>
               <li>Recamaras independientes: <span>2</span></li>
@@ -1267,7 +1299,7 @@
           <div class="item">
             <a href="property-details.html"><img src="assets/images/C5.jpeg" alt=""></a>
             <span class="category">Cabaña Familiar o Doble</span>
-            <h6>$2,200.00/Dia</h6>
+            <h6>$2,000.00/Dia</h6>
             <h4><a href="property-details.html">Salud</a></h4>
             <ul>
               <li>Recamaras independientes: <span>2</span></li>
@@ -1287,7 +1319,7 @@
           <div class="item">
             <a href="property-details.html"><img src="assets/images/C3.jpeg" alt=""></a>
             <span class="category">Cabaña Familiar o Doble</span>
-            <h6>$2,200.00/Dia</h6>
+            <h6>$2,000.00/Dia</h6>
             <h4><a href="property-details.html">Unión</a></h4>
             <ul>
               <li>Recamaras independientes: <span>2</span></li>
@@ -1470,28 +1502,28 @@
   </div>
 
   <script>
-    // Lluvia ligera de emojis inspirados en el Día de Muertos.
+    // Nieve navideña ligera y optimizada
     (function () {
-      var rain = document.getElementById('muertos-rain');
-      if (!rain || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var snow = document.getElementById('navidad-snow');
+      if (!snow || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
-      var symbols = ['🌼', '💀', '🕯️', '🌺', '🧡', '🦋', '✨', '🏵️'];
-      var count = window.innerWidth < 768 ? 11 : 19;
+      var symbols = ['❄', '❅', '❆', '✨', '⭐', '❄️'];
+      var count = window.innerWidth < 768 ? 12 : 22;
       var fragment = document.createDocumentFragment();
 
       for (var i = 0; i < count; i++) {
         var item = document.createElement('span');
-        item.className = 'muertos-emoji';
+        item.className = 'snow-flake';
         item.textContent = symbols[i % symbols.length];
         item.style.setProperty('--left', (Math.random() * 98) + '%');
-        item.style.setProperty('--size', (17 + Math.random() * 13) + 'px');
-        item.style.setProperty('--mobile-size', (14 + Math.random() * 7) + 'px');
-        item.style.setProperty('--duration', (10 + Math.random() * 11) + 's');
+        item.style.setProperty('--size', (16 + Math.random() * 14) + 'px');
+        item.style.setProperty('--mobile-size', (13 + Math.random() * 8) + 'px');
+        item.style.setProperty('--duration', (9 + Math.random() * 11) + 's');
         item.style.setProperty('--delay', (-Math.random() * 18) + 's');
-        item.style.setProperty('--drift', ((Math.random() * 120) - 60) + 'px');
+        item.style.setProperty('--drift', ((Math.random() * 100) - 50) + 'px');
         fragment.appendChild(item);
       }
-      rain.appendChild(fragment);
+      snow.appendChild(fragment);
     })();
   </script>
   <script src="assets/js/audio-player.js"></script>
